@@ -1,0 +1,11 @@
+{
+  "__name__": "Pavel Knapek - Bar Chart Plugin",
+  "__property__.data": "Data",
+  "__property__.width": "Width",
+  "__property__.height": "Height",
+  "__property__.rulesType": "Rules type",
+  "__property__.rulesColor": "Rules color",
+  "__property__.barWidth": "Bar width",
+  "__property__.frontColor": "Bar Color",
+  "__preset__.test_chart": "Test chart"
+}

@@ -1,0 +1,25 @@
+{
+  "test_chart": {
+    "data": [
+      {
+        "label": "33",
+        "value": 33,
+        "frontColor": "#009900"
+      },
+      {
+        "label": "66",
+        "value": 66
+      },
+      {
+        "label": "99",
+        "value": 99
+      }
+    ],
+    "height": 300,
+    "width": 200,
+    "frontColor": "#990000",
+    "barWidth": 40,
+    "rulesTypes": "dotted",
+    "rulesColor": "#000000"
+  }
+}

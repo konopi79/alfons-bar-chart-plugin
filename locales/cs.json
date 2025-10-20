@@ -1,0 +1,11 @@
+{
+  "__name__": "Pavel Knapek - Bar Chart Plugin",
+  "__property__.data": "Data",
+  "__property__.width": "Šířka",
+  "__property__.height": "Výška",
+  "__property__.rulesType": "Typ mřížky",
+  "__property__.rulesColor": "Barva mřížky",
+  "__property__.barWidth": "Šířka sloupce",
+  "__property__.frontColor": "Barva sloupce",
+  "__preset__.test_chart": "Testovací graf"
+}
